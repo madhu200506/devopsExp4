@@ -16,7 +16,7 @@ dependencies {
 
 group = 'org.example'
 version = '1.0-SNAPSHOT'
-task run(type: javaExec){
-    mainClass = 'org.example.App'
-    classpath=sourceSets.main.runtimeClasspath
+tasks.register('runApp', JavaExec) {
+    mainClass = 'com.example.Main'
+    classpath = sourceSets.main.runtimeClasspath
 }
